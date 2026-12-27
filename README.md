@@ -28,8 +28,5 @@ The different problems I encountered during the test phase are :
 ## SCREENSHOT
 ![preview](https://user-images.githubusercontent.com/105000222/177001020-8b92661c-0a38-4add-9a99-55fbdca2761f.png)
 
- ## VIDEO (NOT UP TO DATE)
-[![](https://i.ytimg.com/vi_webp/bg1k_lEbkhA/maxresdefault.webp)](https://www.youtube.com/watch?v=bg1k_lEbkhA)
-
 ## CREDITS
 Thanks to [dr-NHA](https://github.com/dr-NHA) for his help.
